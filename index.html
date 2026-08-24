@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaTech, tienda ficticia de tecnología para estudiar, trabajar y jugar.">
+  <title>NovaTech | Inicio</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor barra-navegacion">
+      <a class="logo" href="index.html" aria-label="NovaTech, ir al inicio">Nova<span>Tech</span></a>
+      <nav aria-label="Navegación principal">
+        <ul class="menu">
+          <li><a class="activo" aria-current="page" href="index.html">Inicio</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="registro.html">Registro</a></li>
+          <li><a href="login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="contenedor hero-contenido">
+        <p class="etiqueta">Tecnología que te acompaña</p>
+        <h1>Bienvenido a NovaTech</h1>
+        <p>Encuentra equipos y accesorios seleccionados para potenciar tus estudios, tu trabajo y tus momentos de entretención.</p>
+        <div class="grupo-botones">
+          <a class="boton" href="productos.html">Ver productos</a>
+          <a class="boton boton-secundario" href="registro.html">Crear una cuenta</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion contenedor" aria-labelledby="titulo-destacados">
+      <div class="titulo-seccion">
+        <p class="etiqueta">Selección especial</p>
+        <h2 id="titulo-destacados">Productos destacados</h2>
+      </div>
+      <div class="grilla-productos">
+        <article class="tarjeta-producto">
+          <img src="img/notebook.svg" alt="Notebook NovaBook de color azul oscuro">
+          <div class="tarjeta-contenido">
+            <h3>Notebook NovaBook Air</h3>
+            <p>Rendimiento liviano para estudiar y trabajar desde cualquier lugar.</p>
+            <a class="enlace-accion" href="productos.html">Conocer producto →</a>
+          </div>
+        </article>
+        <article class="tarjeta-producto">
+          <img src="img/audifonos.svg" alt="Audífonos inalámbricos negros">
+          <div class="tarjeta-contenido">
+            <h3>Audífonos Pulse Pro</h3>
+            <p>Sonido envolvente, conexión Bluetooth y comodidad todo el día.</p>
+            <a class="enlace-accion" href="productos.html">Conocer producto →</a>
+          </div>
+        </article>
+        <article class="tarjeta-producto">
+          <img src="img/smartwatch.svg" alt="Reloj inteligente con pantalla azul">
+          <div class="tarjeta-contenido">
+            <h3>Smartwatch Orbit</h3>
+            <p>Actividad, notificaciones y bienestar directamente en tu muñeca.</p>
+            <a class="enlace-accion" href="productos.html">Conocer producto →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-alternativa" aria-labelledby="titulo-video">
+      <div class="contenedor video-layout">
+        <div>
+          <p class="etiqueta">Inspírate</p>
+          <h2 id="titulo-video">La tecnología transforma nuestras ideas</h2>
+          <p>Conoce algunas tendencias que están cambiando la manera en que vivimos y nos comunicamos.</p>
+        </div>
+        <div class="video-responsive">
+          <iframe src="https://www.youtube-nocookie.com/embed/0U-4U_dgKcI" title="Video sobre tecnología e innovación" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor pie-contenido">
+      <div><strong>NovaTech</strong><p>© <span class="anio-actual">2026</span> · contacto@novatech.cl · +56 9 5555 0101</p></div>
+      <nav aria-label="Navegación del pie de página"><a href="index.html">Inicio</a><a href="productos.html">Productos</a><a href="registro.html">Registro</a><a href="login.html">Ingresar</a></nav>
+    </div>
+  </footer>
+  <script src="js/validaciones.js"></script>
+</body>
+</html>
